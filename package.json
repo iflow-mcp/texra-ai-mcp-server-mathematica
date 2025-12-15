@@ -1,8 +1,7 @@
 {
-  "name": "mathematica-server",
+  "name": "@iflow-mcp/mathematica-server",
   "version": "0.1.0",
   "description": "A Model Context Protocol server",
-  "private": true,
   "type": "module",
   "bin": {
     "mathematica-server": "./build/index.js"
